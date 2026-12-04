@@ -1,11 +1,16 @@
+<p align="center">
+<img src="./riverside-noticeboard-banner.png" width="100%" alt="Superintendent Simulator — Riverside Maintenance — Free five-day demo" />
+</p>
+
 <div align="center">
 
-# Superintendent Simulator
-### Take the keys. Keep Riverside running.
+### Your first shift starts here.
 
 **A free five-day, first-person maintenance demo by iArvin0.**
 
-**[Download free on itch.io →](https://iarvin0.itch.io/superintendent-simulator)** · [Watch the gameplay teaser](https://youtu.be/cwkjnXq1-HU)
+<a href="https://iarvin0.itch.io/superintendent-simulator"><img src="./download-paper-tag-v3.png" width="420" alt="Download the free Windows demo on itch.io" /></a>
+
+**[Watch the 31-second gameplay teaser →](https://youtu.be/cwkjnXq1-HU)**
 
 Windows 64-bit · Single player · English · Keyboard & mouse
 
@@ -17,7 +22,7 @@ Windows 64-bit · Single player · English · Keyboard & mouse
 
 Step into the role of a building superintendent. Clean shared spaces, work through hands-on repairs and respond to residents’ requests across five in-game days. Order supplies from your phone, collect deliveries and keep the building running.
 
-## What you’ll do
+## The Riverside job board
 
 - **Clean:** spray and wipe dirty windows, sweep shared areas and mop wet floors.
 - **Repair:** replace faulty bulbs and fix plumbing using contextual tool interactions.
@@ -26,17 +31,23 @@ Step into the role of a building superintendent. Clean shared spaces, work throu
 - **Explore building systems:** inspect electrical circuits, water equipment and the heating plant.
 - **Continue your shift:** saved progress and automatic checkpoints support returning to the demo.
 
-## Gameplay gallery
+## See the work for yourself
 
-### Hands-on repairs
+### MAKE A VISIBLE DIFFERENCE / Clean the glass
+
+![Actual in-engine window cleaning preview](https://img.itch.zone/aW1nLzMzMjQ5NjE5LmdpZg==/original/ckqBmJ.gif)
+
+*In-engine cleaning sequence, shown at 1.4× speed.*
+
+### WORK ORDER 01 / Get hands-on
 
 ![Actual gameplay: lamp repair with screwdriver and contextual controls](https://img.itch.zone/aW1nLzMzMjg0NTI5LnBuZw==/original/lgE270.png)
 
-### Resident requests
+### WORK ORDER 02 / Help the residents
 
 ![Actual in-game Jobs interface with a resident request and Accept Job button](https://img.itch.zone/aW1nLzMzMjg0NDg3LnBuZw==/original/9MDayb.png)
 
-### Below the surface
+### WORK ORDER 03 / Keep the systems running
 
 ![Actual gameplay: Riverside heating plant with boiler and distribution pipes](https://img.itch.zone/aW1nLzMzMjg3NjQ2LnBuZw==/original/EvxZbY.png)
 
