@@ -2,6 +2,27 @@
 <img src="./riverside-noticeboard-banner.png" width="100%" alt="Superintendent Simulator — Riverside Maintenance — Free five-day demo" />
 </p>
 
+## Latest update · 0.1.1-demo
+
+**Persian UI & Settings Update — 6 December 2026**
+
+[Read the full update notes →](https://github.com/iArvin0/SuperintendentSimulator-Demo/releases/tag/v0.1.1-demo) · **[Download on itch.io →](https://iarvin0.itch.io/superintendent-simulator#download)**
+
+- **English / Persian UI** for menus, phone apps, messages, jobs, tutorials and subtitles.
+- Choose **English** or **Persian** in Settings, then press **Apply & save**.
+- Improved Persian typography, blue text contrast, menu/loading alignment and mixed-text editing.
+- **30 / 45 FPS options** alongside higher limits and Unlimited; turn VSync off for a manual cap.
+
+**Both 0.1.1-demo (latest) and 0.1.0-demo (previous) are downloadable only on itch.io.** Voices and in-world signs remain English.
+
+<div dir="rtl" align="right">
+
+**آپدیت ۰.۱.۱ منتشر شد:** رابط فارسی، بهبود فونت و چیدمان، ویرایش متن ترکیبی و گزینه‌های ۳۰ و ۴۵ فریم. در تنظیمات Persian را انتخاب کنید و Apply & save را بزنید. نسخهٔ جدید و قبلی فقط از itch.io قابل دانلود هستند.
+
+</div>
+
+---
+
 <div align="center">
 
 ### Your first shift starts here.
@@ -12,7 +33,7 @@
 
 **[Watch the 31-second gameplay teaser →](https://youtu.be/cwkjnXq1-HU)**
 
-Windows 64-bit · Single player · English · Keyboard & mouse
+Windows 64-bit · Single player · English / Persian UI · Keyboard & mouse
 
 </div>
 
@@ -71,10 +92,11 @@ Unity Editor is not required. Graphics, audio, display, subtitles and key bindin
 | Main language | C# |
 | Genre | First-person maintenance simulation |
 | Demo scope | Five in-game days |
+| Interface languages | English / Persian |
 | Availability | Free Windows demo on itch.io |
 | Status | In development |
 
-This repository is a **public project showcase**. It contains information and promotional media, not the game source code or playable builds. Downloads are hosted on itch.io; no GitHub release is provided.
+This repository is a **public project showcase**. It contains information and promotional media, not the game source code or playable builds. Game downloads are hosted only on itch.io. [GitHub Releases](https://github.com/iArvin0/SuperintendentSimulator-Demo/releases) contain update notes and links, not game builds or Unity source.
 
 ## Feedback & collaboration
 
@@ -93,7 +115,7 @@ Interested publishers, sponsors and collaborators are welcome to get in touch.
 
 در **Superintendent Simulator** مسئول رسیدگی به ساختمان Riverside هستید: نظافت فضاهای مشترک، تعمیر لامپ و لوله‌کشی، پاسخ به درخواست ساکنان و سفارش وسایل از فروشگاه گوشی. دمو شامل پنج روز داخل بازی است و پیشرفت شما ذخیره می‌شود.
 
-این بازی توسط **آروین / iArvin0** به‌صورت انفرادی با Unity ساخته شده است. دمو برای ویندوز ۶۴ بیتی رایگان است؛ متن و دیالوگ‌های بازی انگلیسی هستند.
+این بازی توسط **آروین / iArvin0** به‌صورت انفرادی با Unity ساخته شده است. دمو برای ویندوز ۶۴ بیتی رایگان است؛ رابط کاربری و زیرنویس فارسی و انگلیسی دارد و صداها انگلیسی هستند.
 
 **[دانلود رایگان از itch.io](https://iarvin0.itch.io/superintendent-simulator)** · **[تماشای تیزر](https://youtu.be/cwkjnXq1-HU)**
 
