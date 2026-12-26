@@ -1,25 +1,22 @@
 <p align="center">
-<img src="./riverside-noticeboard-banner.png" width="100%" alt="Superintendent Simulator — Riverside Maintenance — Free five-day demo" />
+<img src="https://img.itch.zone/aW1nLzM0OTQ5NzA2LnBuZw==/original/lEXKeS.png" width="100%" alt="Superintendent Simulator — Riverside Maintenance — Free five-day demo" />
 </p>
 
-## Latest update · 0.1.1-demo
+## Latest update · 0.2.0-demo
 
-**Persian UI & Settings Update — 6 December 2026**
+Step outside Riverside Residences and follow the pedestrians past the fountains to the closed bridge. Back in apartment 103, the leak now spreads onto the open floor so you can reach it with the mop. Wider strokes leave a damp trail that fades as you work.
 
-[Read the full update notes →](https://github.com/iArvin0/SuperintendentSimulator-Demo/releases/tag/v0.1.1-demo) · **[Download on itch.io →](https://iarvin0.itch.io/superintendent-simulator#download)**
+[Download the Riverside District update for Windows on itch.io](https://iarvin0.itch.io/superintendent-simulator#download) · [Watch 31 seconds of gameplay](https://youtu.be/cwkjnXq1-HU)
 
-- **English / Persian UI** for menus, phone apps, messages, jobs, tutorials and subtitles.
-- Choose **English** or **Persian** in Settings, then press **Apply & save**.
-- Improved Persian typography, blue text contrast, menu/loading alignment and mixed-text editing.
-- **30 / 45 FPS options** alongside higher limits and Unlimited; turn VSync off for a manual cap.
+<div dir="rtl">
 
-**Both 0.1.1-demo (latest) and 0.1.0-demo (previous) are downloadable only on itch.io.** Voices and in-world signs remain English.
+**به‌روزرسانی محلهٔ ریورساید**
 
-<div dir="rtl" align="right">
-
-**آپدیت ۰.۱.۱ منتشر شد:** رابط فارسی، بهبود فونت و چیدمان، ویرایش متن ترکیبی و گزینه‌های ۳۰ و ۴۵ فریم. در تنظیمات Persian را انتخاب کنید و Apply & save را بزنید. نسخهٔ جدید و قبلی فقط از itch.io قابل دانلود هستند.
+از ساختمان بیرون بروید و از کنار آب‌نماها تا پل بسته قدم بزنید. در واحد ۱۰۳ آب دیگر پشت پایهٔ روشویی گیر نمی‌کند. با هر حرکت تی بخش بیشتری از کف را تمیز می‌کنید و رد نم به‌تدریج محو می‌شود.
 
 </div>
+
+[Read the release notes](https://github.com/iArvin0/SuperintendentSimulator-Demo/releases/tag/v0.2.0-demo)
 
 ---
 
